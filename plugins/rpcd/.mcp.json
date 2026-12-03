@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rpcd": {
+      "type": "http",
+      "url": "https://mcp.peakswc.com/mcp"
+    }
+  }
+}

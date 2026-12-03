@@ -1,0 +1,13 @@
+{
+  "name": "peakswc",
+  "owner": { "name": "PeakSWC", "url": "https://mcp.peakswc.com" },
+  "description": "Remote PC Diagnostics plugins for Claude Code",
+  "plugins": [
+    {
+      "name": "rpcd",
+      "source": "./plugins/rpcd",
+      "description": "Diagnose and repair your shop's Windows PCs through Remote PC Diagnostics.",
+      "category": "productivity"
+    }
+  ]
+}

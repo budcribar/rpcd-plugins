@@ -1,0 +1,11 @@
+{
+  "name": "rpcd",
+  "displayName": "Remote PC Diagnostics",
+  "version": "1.0.0",
+  "description": "Diagnose and repair your shop's Windows PCs through Remote PC Diagnostics: checks, stress tests, benchmarks, one-at-a-time fixes with undo, and the service workflow.",
+  "author": { "name": "PeakSWC", "url": "https://mcp.peakswc.com" },
+  "homepage": "https://mcp.peakswc.com",
+  "repository": "https://github.com/budcribar/rpcd-plugins",
+  "license": "MIT",
+  "keywords": ["windows", "pc-repair", "diagnostics", "it-support", "mcp"]
+}
