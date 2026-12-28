@@ -76,10 +76,10 @@ Coach them step by step while you read `get_status` kind=interactive_tests. Warn
 
 ## Service workflow (a full tune-up)
 
-1. `start_workflow_review`, then `get_status` kind=workflow until the stage is Review.
+1. `run_intake_tests`, then `get_status` kind=workflow until the stage is Review.
 2. Go through the offered fixes with the person and tick the agreed ones with `set_workflow_fixes`.
 3. `start_workflow_run`, then follow `get_status` kind=workflow. It may restart the PC more than once.
-4. When it is done, summarize the client report. `publish_workflow_report` makes a public link (ask first).
+4. When it is done, summarize the client report. `publish_report` makes a public link (ask first).
 5. To take a fix back, `change_workflow_report_item` with the fix's id and undo. Undo puts back every change that fix made,
    and redo runs it again.
 
