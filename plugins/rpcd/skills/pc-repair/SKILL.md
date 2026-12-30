@@ -76,7 +76,7 @@ Coach them step by step while you read `get_status` kind=interactive_tests. Warn
 
 ## Service workflow (a full tune-up)
 
-1. `run_intake_tests`, then `get_status` kind=workflow until the stage is Review.
+1. `start_intake_tests`, then `get_status` kind=workflow until the stage is Review.
 2. Go through the offered fixes with the person and tick the agreed ones with `set_workflow_fixes`.
 3. `start_workflow_run`, then follow `get_status` kind=workflow. It may restart the PC more than once.
 4. When it is done, summarize the client report. `publish_report` makes a public link (ask first).
